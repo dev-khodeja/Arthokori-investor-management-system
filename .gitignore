@@ -1,0 +1,60 @@
+# Dependencies
+**/node_modules/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+.secrets/
+*.pem
+*.key
+*.p12
+
+# Build output and test coverage
+/dist/
+/build/
+Client/dist/
+Client/build/
+Server/dist/
+Server/build/
+coverage/
+
+# Project presentation and report files
+/Arthokori_Presentation.ppsx
+/Arthokori_Presentation.pptx
+/Arthokori_Project_Report.docx
+/Arthokori_Project_Report.pdf
+
+# Local caches
+.cache/
+.vite/
+**/.vite/
+.eslintcache
+
+# Logs and runtime files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.pid
+*.pid.lock
+
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+*.swp
+*.swo
+*~
